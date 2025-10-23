@@ -1,0 +1,240 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="05aecb1b-2945-4db4-831e-99d254cdbcbc" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Empleados</ID>
+  <Name>Empleados</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-3155" scrolltop="-4260" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="9657" y="13520" backcolor="16777215" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900144420100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="vw_Orders" left="20" top="0" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3307" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000eb0c000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_vw_Orders" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-3155</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-4260</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="a37b1888-ebe9-4a53-82b2-9ffe42a6deac">
+    <DataSourceViewID>NorthwindVista</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="04620666-9b11-40f7-b48b-d61c4094eee1">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="3568f285-41e0-425f-89c8-927337a9e040">
+      <ID>Order ID</ID>
+      <Name>Order ID</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="54d04779-4da1-44b9-b828-cafa41f9c58a">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="25c19136-7909-4d96-ade6-689955506d18">
+            <TableID>dbo_vw_Orders</TableID>
+            <ColumnID>OrderID</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="b124945d-c046-4183-a93d-628ffaf013d6">
+          <AttributeID>Emp Nombre</AttributeID>
+          <Name>Emp Nombre</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f5baf18d-e4f7-4f6e-b4b7-a09c2e4aeef4">
+          <AttributeID>Jefe Nombre</AttributeID>
+          <Name>Jefe Nombre</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="085a10ca-bf09-4a20-a199-ccec41fdb7e1">
+          <AttributeID>Jefe City</AttributeID>
+          <Name>Jefe City</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="07501695-ee7b-4cac-9885-f85a70054406">
+          <AttributeID>Jefe Region</AttributeID>
+          <Name>Jefe Region</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e85778e1-2414-4303-a797-6cd437bc1f99">
+          <AttributeID>Jefe Country</AttributeID>
+          <Name>Jefe Country</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1fe0d468-0487-40c9-acd5-c61b428d8e3b">
+      <ID>Emp Nombre</ID>
+      <Name>Emp Nombre</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ca8db210-70a9-464d-bf00-21c33b1b4310">
+          <DataType>WChar</DataType>
+          <DataSize>31</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="88636c6f-036b-4f77-8f02-65890eaaf467">
+            <TableID>dbo_vw_Orders</TableID>
+            <ColumnID>empNombre</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9b7989c4-476b-4fa9-92ca-fb34f63415a3">
+      <ID>Jefe Nombre</ID>
+      <Name>Jefe Nombre</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2f0acc5a-0164-470a-9249-8e997cdba7a2">
+          <DataType>WChar</DataType>
+          <DataSize>31</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7b63d488-c9b1-41f9-b347-dfb50df5d9ef">
+            <TableID>dbo_vw_Orders</TableID>
+            <ColumnID>jefeNombre</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1c35281e-8382-4f9d-a642-6a36f1107078">
+      <ID>Jefe City</ID>
+      <Name>Jefe City</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c389a0b3-8cd1-4bb3-b2a5-1cdd7192af2e">
+          <DataType>WChar</DataType>
+          <DataSize>40</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e364fbc9-723d-4d6c-8daf-b60eeb6fddba">
+            <TableID>dbo_vw_Orders</TableID>
+            <ColumnID>jefeCity</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d0cf9437-2154-4f20-a0ae-5b07e1d00746">
+      <ID>Jefe Region</ID>
+      <Name>Jefe Region</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1effc979-2978-47ed-9ac6-cae1a7bac8fd">
+          <DataType>WChar</DataType>
+          <DataSize>40</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c537d63b-9fc2-4f76-9523-0b2fdf0f0062">
+            <TableID>dbo_vw_Orders</TableID>
+            <ColumnID>jefeRegion</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="cfe6bc09-a002-49a0-a305-90d1ebbeb35f">
+      <ID>Jefe Country</ID>
+      <Name>Jefe Country</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b6fabeed-7e12-4396-8f3b-5dacac208ee1">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="662ffb7a-6a31-425f-9a19-9e16ddf9f61a">
+            <TableID>dbo_vw_Orders</TableID>
+            <ColumnID>jefeCountry</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="aa466c93-91fa-482f-9b17-b6c36bc56507">
+      <ID>Jerarquía</ID>
+      <Name>Jerarquía</Name>
+      <Levels>
+        <Level dwd:design-time-name="f814da1c-41a5-42e2-9090-4918ddc7698f">
+          <ID>Emp Nombre</ID>
+          <Name>Emp Nombre</Name>
+          <SourceAttributeID>Emp Nombre</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="b2a1dfa1-c6ae-4d0d-83f0-99b3b999e2c2">
+          <ID>Jefe Country</ID>
+          <Name>Jefe Country</Name>
+          <SourceAttributeID>Jefe Country</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="094b6240-edd8-4230-b31e-267971bea57b">
+          <ID>Jefe Region</ID>
+          <Name>Jefe Region</Name>
+          <SourceAttributeID>Jefe Region</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="86f03001-86f9-494d-86b7-79b6b7d36380">
+          <ID>Jefe City</ID>
+          <Name>Jefe City</Name>
+          <SourceAttributeID>Jefe City</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="d7794055-d4f4-45c3-af78-0a5c26b3b70b">
+          <ID>Jefe Nombre</ID>
+          <Name>Jefe Nombre</Name>
+          <SourceAttributeID>Jefe Nombre</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

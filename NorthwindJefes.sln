@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "NorthwindJefes", "NorthwindJefes\NorthwindJefes.dwproj", "{0DBD0EAE-64C2-5395-0B13-DDFE9FAEEE22}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DBD0EAE-64C2-5395-0B13-DDFE9FAEEE22}.Development|Default.ActiveCfg = Development
+		{0DBD0EAE-64C2-5395-0B13-DDFE9FAEEE22}.Development|Default.Build.0 = Development
+		{0DBD0EAE-64C2-5395-0B13-DDFE9FAEEE22}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {52739B20-EA9D-4E48-A37D-B4EBF4C60F4E}
+	EndGlobalSection
+EndGlobal
